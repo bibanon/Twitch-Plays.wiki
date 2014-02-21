@@ -8,7 +8,7 @@
 
 While it started slowly, it now consistently has over 50,000 viewers at any given time, making doing just about anything an arduous task.
 
-## Day 1: Genesis
+---
 
 The beginnings of the adventure aren’t well documented, due to the small number of viewers early on. What is known is that the character’s name is Red, and he started with a **Charmander**, that was named **ABBBBBBK (**.The fans decided to refer to her as **Abby**. The character stumbled his way through the early game, picking up two Rattata. The first of which had no nickname, while the second was named **JLVWNOOOO**. He was called **Jay Leno** by the fans. They also picked up a **Pidgey**, which also received no nickname. Brock was disposed of at an unknown time.
 
