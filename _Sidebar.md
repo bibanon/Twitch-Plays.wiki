@@ -2,8 +2,8 @@
 
 [**Bibliotheca Anonoma**](https://github.com/bibanon/bibanon/wiki)
 
-Twitch Plays Pokemon
-===============
+Twitch Plays
+------------
 
 * [[Home]]
 * [[History of Twitch Plays Pokemon]]
