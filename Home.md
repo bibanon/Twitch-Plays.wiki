@@ -11,8 +11,8 @@ Check the sidebar for more information.
 
 Later updates to the script introduced:
 
-* A *democracy* mode, requiring users to take a vote on the next button to press
-* A *tug-of-war* system, allowing users to vote for the script to run a free-for-all *anarchy* mode, or return to the new *democracy* mode.
+* A **Democracy** mode, requiring users to vote on the next button to press.
+* A **tug-of-war** system, allowing users to vote for the script to run a free-for-all **Anarchy** mode, or return to the organized *Democracy* mode.
 
 Progress is mindnumbingly slow, and mishaps many. But over time, the crowd manages to train their pokemon, defeat several gym leaders, and even spin a satirical narrative and mythology that explains mishaps or miracles.
 
