@@ -24,7 +24,7 @@ Progress is mindnumbingly slow, and mishaps many. But over time, the crowd manag
 
 Here's the best way to begin:
 
-1. Read the Twitch Plays Pokemon [[History.|History of Twitch Plays Pokemon]
+1. Read the Twitch Plays Pokemon [[History.|History of Twitch Plays Pokemon]]
 2. Watch the [YouTube TPP Timelapses.](http://www.youtube.com/playlist?list=PL-0F87_Txx-u-mZmTTGAsDAL4rzmItdT0)
 3. Try your luck in [the Twitch.tv streams.](http://www.twitch.tv/twitchplayspokemon)
 4. Record any progress on **this wiki.**
