@@ -20,6 +20,15 @@ Later updates to the script introduced:
 
 Progress is mindnumbingly slow, and mishaps many. But over time, the crowd manages to train their pokemon, defeat several gym leaders, and even spin a satirical narrative and mythology that explains mishaps or miracles.
 
+### Getting Started
+
+Here's the best way to begin:
+
+1. Read or Watch the Twitch Plays Pokemon Introduction.
+2. Watch the YouTube TPP Timelapses.
+3. Try your luck in the streams.
+4. Record any progress on this wiki.
+
 ### Editing This Wiki
 
 This wiki provides a community-editable space for players to record events and folklife from the stream in real time. It provides a more stable and open alternative to the original Google Doc, which went private due to a flood of editors.
@@ -29,6 +38,8 @@ Jump in to add to (and clean up) this wiki. Editors will need:
 * [A Github Account](https://github.com/join) - After login, an edit button will appear above every wikipage.
 * [Markdown Syntax](http://support.mashery.com/docs/customizing_your_portal/Markdown_Cheat_Sheet) - The same syntax famously used on [Reddit](http://www.reddit.com/wiki/commenting) and Tumblr.
 * [Imgur for Image Hosting](http://imgur.com) - Reduces the strain on this wiki.
+* Use `[[wikilinks]]` to create pages. Edit a page, wrap the word containing the page title you want with `[[parentheses]]`. Then save the page and click on the red link to edit that empty page.
+  * Notice that this `[[special kind of wikilink|linking to a page with this name]]` has the opposite syntax of Mediawiki, so don't get confused.
 
 ### About This Wiki
 
