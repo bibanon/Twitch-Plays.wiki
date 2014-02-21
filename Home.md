@@ -4,7 +4,7 @@
 
 In less than a week, the anarchic mob, despite the odds, made unbelievable progress through the game. The players generated a subculture that went viral around the internet, earning the attention of the [BBC](http://www.bbc.co.uk/news/technology-26240191), [CNN](http://www.ibtimes.com/what-twitch-plays-pokemon-worldwide-pokemon-red-live-stream-attracts-thousands-players-video-1556636), and many other internet communities. 
 
-The script might even pioneer a new form of crowdscourced co-op gaming, *Twitch Plays*.
+The script used in TPP might even pioneer a new form of crowdscourced co-op gaming, *Twitch Plays*.
 
 ### How it Works
 
