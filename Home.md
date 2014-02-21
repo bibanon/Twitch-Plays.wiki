@@ -18,16 +18,17 @@ Progress is mindnumbingly slow, and mishaps many. But over time, the crowd manag
 
 ### Editing This Wiki
 
-Just like the stream, we invite and encourage the community to add to (and clean up) this wiki. 
+We invite and encourage the community to add to (and clean up) this wiki. 
 
-You will need:
+Editors will need:
 
 * [A Github Account](https://github.com/join) - After login, an edit button will appear above this wiki.
 * [Markdown Syntax](http://support.mashery.com/docs/customizing_your_portal/Markdown_Cheat_Sheet) - The same syntax famously used on [Reddit](http://www.reddit.com/wiki/commenting) and Tumblr.
+* [Images uploaded to Imgur](http://imgur.com) - Reduces the strain on the wiki.
 
 ### About This Wiki
 
-This wiki is an initiative created by the [Bibliotheca Anonoma](http://github.com/bibanon/bibanon/wiki), designed to document the progress, subculture, and the viral madness of this amazing internet phenomenon.
+This is an initiative created by the [Bibliotheca Anonoma](http://github.com/bibanon/bibanon/wiki), designed to document the progress, subculture, and the viral madness of this amazing internet phenomenon.
 
 The wiki utilizes the Github Gollum Wiki engine, a Git-based wiki engine used for easy archival and revision tracking.
 
