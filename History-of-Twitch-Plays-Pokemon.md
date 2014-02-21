@@ -8,7 +8,7 @@
 
 While it started slowly, it now consistently has over 50,000 viewers at any given time, making doing just about anything an arduous task.
 
-[The History of Twitch Plays Pokemon is also narrated in this YouTube video.](http://www.youtube.com/watch?v=irFzSAW12og)
+The History of Twitch Plays Pokemon is also [narrated in this YouTube video.](http://www.youtube.com/watch?v=irFzSAW12og)
 
 ---
 
