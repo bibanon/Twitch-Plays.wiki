@@ -2,11 +2,20 @@
 
 [**Bibliotheca Anonoma**](https://github.com/bibanon/bibanon/wiki)
 
-Twitch Plays
+Twitch Plays Pokemon
 ===============
 
-### Twitch Plays Pokemon
+* [[History of Twitch Plays Pokemon]]
+* [[Pokemon List]]
 
-### Twitch Plays Hivemind Source Code
+### External Links
 
-* [Source Code]()
+* [YouTube - Timelapse + Highlights](http://www.youtube.com/playlist?list=PL-0F87_Txx-u-mZmTTGAsDAL4rzmItdT0)
+* [Twitch.tv - TP Pokemon Stream](http://www.twitch.tv/twitchplayspokemon)
+* [Reddit - TP Pokemon Subreddit](http://www.reddit.com/r/twitchplayspokemon)
+* [TPP Google Doc Viewer](https://sites.google.com/site/twitchplayspokemonstatus/)
+* [Wikipedia - Twitch Plays Pokemon](http://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon)
+
+### Hivemind Source Code
+
+* [Source Code]() - Make your own Twitch Plays!
