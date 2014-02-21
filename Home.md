@@ -24,7 +24,7 @@ Editors will need:
 
 * [A Github Account](https://github.com/join) - After login, an edit button will appear above this wiki.
 * [Markdown Syntax](http://support.mashery.com/docs/customizing_your_portal/Markdown_Cheat_Sheet) - The same syntax famously used on [Reddit](http://www.reddit.com/wiki/commenting) and Tumblr.
-* [Images uploaded to Imgur](http://imgur.com) - Reduces the strain on the wiki.
+* [Imgur for Image Hosting](http://imgur.com) - Reduces the strain on the wiki.
 
 ### About This Wiki
 
