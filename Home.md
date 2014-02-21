@@ -41,6 +41,8 @@ Jump in to add to (and clean up) this wiki. Editors will need:
 * Use `[[wikilinks]]` to create pages. Edit a page, wrap the word containing the page title you want with `[[parentheses]]`. Then save the page and click on the red link to edit that empty page.
   * Notice that this `[[special kind of wikilink|linking to a page with this name]]` has the opposite syntax of Mediawiki, so don't get confused.
 
+If you're not sure where to put new content, or are just afraid to screw up the wiki, don't be shy! Just put it in the [[Sandbox]] and we'll deal with it sometime.
+
 ### About This Wiki
 
 This is an initiative created by the [Bibliotheca Anonoma](http://github.com/bibanon/bibanon/wiki), designed to document the progress, subculture, and the viral madness of this amazing internet phenomenon.
