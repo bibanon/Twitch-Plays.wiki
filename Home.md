@@ -1,4 +1,4 @@
-[[http://i.imgur.com/XmXwyVM.jpg|float|width=400px|height=500px]]
+[[http://i.imgur.com/XmXwyVM.jpg|float|width=500px|height=600px]]
 
 **Twitch Plays Pokemon** is a massively-multiplayer online co-op game, challenging a mob of anonymous internet users to collaborate, and possibly complete a game of Pokemon Red.
 
