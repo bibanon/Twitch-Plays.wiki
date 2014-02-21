@@ -1,3 +1,5 @@
+![](http://i.imgur.com/AFsYtOH.png)
+
 The Church of the Helix Fossil is a (semisatirical) religious following by TPP fans, based on the (supposed) guiding light of the immortal object that miraculously turned their chaos into victory.
 
 ## The Helix Fossil
