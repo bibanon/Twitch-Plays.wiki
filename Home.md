@@ -6,11 +6,15 @@ Check the sidebar for more information.
 
 ### How it Works
 
-A Gameboy Emulator streams the screen and recent commands in real time for players to watch. The players then call out commands through a chat window, which cause an [script](https://github.com/sunshinekitty5/TwitchPlaysPokemon) to control the game accordingly. 
+* A Gameboy Emulator *streams the screen* and any recent commands to Twitch.tv for players to watch. 
+* The players then *call out commands* through a chat window, causing an [script](https://github.com/sunshinekitty5/TwitchPlaysPokemon) to control the game accordingly. 
 
-Later updates to the script introduced a *democracy* mode, requiring users to take a vote on the next button to press, and a "tug-of-war" system, allowing users to vote to move to the free-for-all "anarchy" mode, or return to the new "democracy" mode.
+Later updates to the script introduced:
 
-Progression is mindnumbingly slow, and mishaps many. But incredibly, the crowd manages to train their pokemon, defeat several gym leaders, and even spin a narrative to explain random mishaps or miracles.
+* A *democracy* mode, requiring users to take a vote on the next button to press
+* A *tug-of-war* system, allowing users to vote for the script to run a free-for-all *anarchy* mode, or return to the new *democracy* mode.
+
+Progress is mindnumbingly slow, and mishaps many. But over time, the crowd manages to train their pokemon, defeat several gym leaders, and even spin a satirical narrative and mythology that explains mishaps or miracles.
 
 ### Editing This Wiki
 
