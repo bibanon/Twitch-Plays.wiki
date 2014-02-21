@@ -11,9 +11,10 @@ Twitch Plays
 ### Pokemon Red
 
 * [[History of Twitch Plays Pokemon]]
+  * [[TPP Timeline]]
 * [[The Church of the Helix Fossil]]
 * [[Factions]]
-* [[Pokemon List]]
+* [[Sandbox]] - If in doubt, dump what you have here
 
 ### Source Code
 
