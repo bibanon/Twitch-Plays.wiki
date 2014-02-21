@@ -1,1 +1,3 @@
-Welcome to the Twitch-Plays wiki!
+Welcome to the Twitch Plays Pokemon Wiki. This is an initiative created by the [Bibliotheca Anonoma](http://github.com/bibanon/bibanon/wiki) to document the progress, subculture, and the viral madness, sparked by a hivemind of users attempting to progress through a game of Pokemon on a Gameboy emulator.
+
+All Twitch.tv streams and related material will be permanently saved by the Internet Archive as part of the [Preserving Virtual Worlds](https://archive.org/details/virtual_worlds) collection.
