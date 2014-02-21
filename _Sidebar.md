@@ -6,6 +6,10 @@ Twitch Plays
 ------------
 
 * [[Home]]
+* [Edit this Sidebar](https://github.com/bibanon/Twitch-Plays/wiki/_Sidebar/_edit)
+
+### Pokemon Red
+
 * [[History of Twitch Plays Pokemon]]
 * [[Pokemon List]]
 
