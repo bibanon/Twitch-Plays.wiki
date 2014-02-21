@@ -1,4 +1,4 @@
-**The History of Twitch Plays Pokemon**
+> _written by [Pureownege75](http://www.reddit.com/user/Pureownege75)_
 
 This started as a simple social experiment of people trying to overcome their differences, and thus work together. Here’s how it works. There is a live-stream of a hacked version of Pokemon Red, that is controlled by a robot. The robot in turn accepts commands from the chat, the accepted commands are up, down, left, right, B, A, and Start. Because of this, the game is controlled by numerous people at once. The team who controls Red is often referred to fans as **The Hivemind** as they collectively try to bring him to his goal. While it started slowly, it now consistently has over 50,000 viewers at any given time, making doing just about anything an arduous task.
 
@@ -38,3 +38,9 @@ The hivemind, after wandering around aimlessly for a bit, came to the conclusion
 Despite the hardship the PC brought, the team new they had to return, they couldn't progress without the Silph Scope. The went back in, and retrieved both of the deposited items. Furthermore, the team once again attempted to teach Psychic to Drowzee, which was successful this time around. Nearing the mark of one whole week, the team went back to Pokemon Tower, and caught a Gastly, which was given no nicknamed, but called **Rick Gastly** by the fans.
 
 The team slowly, but surely climbed the tower, getting just a little bit further every time, but eventually losing at some point. The Keeper unfortunately lost Psychic in favor of Headbutt on the journey, a big blow, considering how useful Psychic had been for this short spell. DigRat finally evolved into a Raticate as well, gaining the new nickname **BigDig** due to he's obviously bigger size, and how useful Dig was against opposing Gastly and Haunter. Bird Jesus finally obtained an in-game nickname during a trip to the name rater, **aaabaaajss**. Some decided to call him **Abba Jesus**, but most still referred to him as Bird Jesus. Rick Gastly was also retrieved from the PC without any sacrifice (for once). The team finally made it to Marowak after a while, BigDig being a valuable partner with his ability to slay ghosts. Marowak, as well as the Rocket Trainers above were swiftly defeated by the team. Mr. Fuji was rescued, and the team was able to progress...
+
+## Sources
+
+* [Imgur - Pureownege76's TPP History](http://imgur.com/gallery/71xMQ06)
+* [Reddit - Pureownege76's Original Reddit Post](http://www.reddit.com/r/twitchplayspokemon/comments/1y94r8/the_history_of_twitch_plays_pokemon/)
+* [Reddit - TPP Sidebar History](http://www.reddit.com/r/twitchplayspokemon/wiki/historyoftpp)
