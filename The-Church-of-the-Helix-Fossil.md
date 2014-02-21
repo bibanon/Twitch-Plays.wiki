@@ -1,8 +1,8 @@
-![](http://i.imgur.com/AFsYtOH.png)
-
 The Church of the Helix Fossil is a (semisatirical) religious following by TPP fans, based on the (supposed) guiding light of the immortal object that miraculously turned their chaos into victory.
 
 ## The Helix Fossil
+
+![](http://ih1.redbubble.net/image.15969871.1125/sticker,375x360.png)
 
 When the players managed to navigate Red through the cave at Mount Moon, the players had to choose between picking up the Helix Fossil or the Dome Fossil. Fatefully, they chose the Helix Fossil. Few thought much about the choice. At least at the time.
 
