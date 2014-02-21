@@ -1,4 +1,4 @@
-> _The History of Twitch Plays Pokemon is also [narrated in this YouTube video.](http://www.youtube.com/watch?v=irFzSAW12og)_
+> _**The History of Twitch Plays Pokemon** is also [narrated in this YouTube video.](http://www.youtube.com/watch?v=irFzSAW12og)_
 
 _written by [Pureownege75](http://www.reddit.com/user/Pureownege75)_
 
