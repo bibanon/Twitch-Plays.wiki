@@ -1,4 +1,6 @@
-> _written by [Pureownege75](http://www.reddit.com/user/Pureownege75)_
+> _The History of Twitch Plays Pokemon is also [narrated in this YouTube video.](http://www.youtube.com/watch?v=irFzSAW12og)_
+
+_written by [Pureownege75](http://www.reddit.com/user/Pureownege75)_
 
 **Twitch Plays Pokemon** started as a simple social experiment of people trying to overcome their differences, and thus work together. Here’s how it works. 
 
@@ -7,8 +9,6 @@
 * Because of this, the game is controlled by numerous people at once. The team who controls Red is often referred to fans as **The Hivemind** as they collectively try to bring him to his goal. 
 
 While it started slowly, it now consistently has over 50,000 viewers at any given time, making doing just about anything an arduous task.
-
-The History of Twitch Plays Pokemon is also [narrated in this YouTube video.](http://www.youtube.com/watch?v=irFzSAW12og)
 
 ---
 
