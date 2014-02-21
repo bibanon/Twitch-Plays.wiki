@@ -15,6 +15,7 @@ Twitch Plays
 
 ### Source Code
 
+* [Current Script](https://docs.google.com/document/preview?hgd=1&id=19xpHdD-Dl9DbYOogLytXGXMpvH5WdPiMRLxsywXTwAQ#bookmark=id.9z38kjocwbbv)
 * [VBA (GBA) Twitch.tv Chatbot](https://github.com/sunshinekitty5/TwitchPlaysPokemon/tree/master)
 
 ### External Links
