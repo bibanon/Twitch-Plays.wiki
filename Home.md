@@ -1,4 +1,4 @@
-**Twitch Plays Pokemon** is a "social experiment" designed to challenge a mob of anonymous internet users to collaborate, and possibly win a complicated game of Pokemon Red.
+**Twitch Plays Pokemon** is a social experiment designed to challenge a mob of anonymous internet users to collaborate, and possibly win a complicated game of Pokemon Red.
 
 In less than a week, the anarchic mob made unbelievable progress through the game and generated a subculture that went viral around the internet.
 
