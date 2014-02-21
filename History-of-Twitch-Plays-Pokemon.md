@@ -10,7 +10,28 @@ _written by [Pureownege75](http://www.reddit.com/user/Pureownege75)_
 
 While it started slowly, it now consistently has over 50,000 viewers at any given time, making doing just about anything an arduous task.
 
----
+## Sections
+
+Start dividing up the history into sections; either Days, or between events. It is about to get very long.
+
+(Use `[[wikilinks]]` , which link you to a "Create a New Page" form)
+
+### Week 1 (D1-7)
+
+* **The Book of Genesis** (D1-2) - The stream starts it's humble beginnings.
+* **The Book of the Helix Fossil** (D2) - The players' eyes are opened to the Glory of the Helix Fossil for the first time.
+* **The Book of the DigRat** (D?) - Rattata learns Dig, and uses it to frustrating effect to impede the players' progress.
+* **The Book of Bird Jesus** (D?) - A Pidgeot brings the players sweet victory over their second gym leader, giving him the nickname "Bird Jesus" as one of the prophets of the Helix Fossil.
+* **The Book of the False Prophet** (D?) - Players have high hopes for an Eevee obtained in a trade. Instead, the Eevee brings them only sorrow through a string of constant mishaps, and players brand it "The False Prophet", an agent of the Dome Fossil. 
+* **The Book of Democracy** (D?) - With increasing popularity bringing spammers and anarchy, and impeding doom lurking in the Team Rocket maze, the creator decides change the script to choose buttons by vote. Players divide into two camps, with the Anarchists launching the "Start9 Riots" in protest.
+* **The Book of The Labyrinth** (D?) - The players debate the introduction of democracy, right as democracy brings them deliverance from the maze.
+* **The Book of The Keeper** (D?)
+* **The Book of Absolute Dualism** (D?) - Players can now vote between Democracy or Anarchy, allowing them to choose between order and disorder with a vote. The two factions battle to determine which system dominates for the moment.
+* **The Book of the Renamer** (D?) - The players consult the Name Rater to give their pokemon new identities.
+* **The Book of C3KO** (D?) - The players earn a powerful ally; but are they worthy of his presence?
+* **The Book of Rick Ghastly** (D?) - A new ally is obtained in the form of a ghost pokemon.
+
+## The History (Day 1 - Day 6)
 
 The beginnings of the adventure aren’t well documented, due to the small number of viewers early on. What is known is that the character’s name is Red, and he started with a **Charmander**, that was named **ABBBBBBK (**.The fans decided to refer to her as **Abby**. The character stumbled his way through the early game, picking up two Rattata. The first of which had no nickname, while the second was named **JLVWNOOOO**. He was called **Jay Leno** by the fans. They also picked up a **Pidgey**, which also received no nickname. Brock was disposed of at an unknown time.
 
@@ -48,7 +69,7 @@ However, no progress was made in the Rocket Hideout, and as a result, the creato
 
 After wandering around the city for a while, the team made a successful trip to the PC, releasing the False Prophet and rescuing Drowzee, who finally earned his nickname, **The Keeper** after sacrificing himself to keep the False Prophet away. After minimal progress was made, the chat reverted to Democracy, but the anarchists fought using Start9 once again. This new system was clearly driving the entire stream apart. Ever since it's introduction, the majority of the chat was devoted to choosing one or the other, rather than actually attempting to control the character.
 
-After fighting for a while, Anarchy resumed, with only a few brief periods of Democracy. The team withdrew literally everything in the PC, including our Lord and Savior Helix. They entered with new courage to defeat Giovanni, lead by Bird Jesus. They finally opened the door to Giovanni's lair, after battling a few trainers, who were quickly disposed of by Bird Jesus. In an extremely tight battle, the team lost narrowly to Giovanni's final pokemon, Kangaskhan. The team picked themselves up, and returned with a vengeance in their hearts. They headed back, struggling to get through the elevator, and within reach of Giovanni, when once again DigRat worked his black magic. Once again, they reentered. They faced off against Giovanni, and this time he was defeated, however DigRat once againt dug before they could grab the spoils. The Silph Scope. To many, this was the last straw. The team tried to deposit DigRat once and for all, while others tried to prevent this, fearing the loss of Bird Jesus. They eventually reentered, grabbed it, and left. However, the victory was bittersweet. Many felt that the use of Democracy to beat the Rocket Maze ruined the victory, thus deepening the rift between those in favor of Anarchy, and those for Democracy
+After fighting for a while, Anarchy resumed, with only a few brief periods of Democracy. The team withdrew literally everything in the PC, including our Lord and Savior Helix. They entered with new courage to defeat Giovanni, lead by Bird Jesus. They finally opened the door to Giovanni's lair, after battling a few trainers, who were quickly disposed of by Bird Jesus. In an extremely tight battle, the team lost narrowly to Giovanni's final pokemon, Kangaskhan. The team picked themselves up, and returned with a vengeance in their hearts. They headed back, struggling to get through the elevator, and within reach of Giovanni, when once again DigRat worked his black magic. Once again, they reentered. They faced off against Giovanni, and this time he was defeated, however DigRat once againt dug before they could grab the spoils. The Silph Scope. To many, this was the last straw. The team tried to deposit DigRat once and for all, while others tried to prevent this, fearing the loss of Bird Jesus. They eventually reentered, grabbed it, and left. However, the victory was bittersweet. Many felt that the use of Democracy to beat the Rocket Maze ruined the victory, thus deepening the rift between those in favor of Anarchy, and those for Democracy.
 
 They entered Lavender Town, and the Pokemon Tower, and swiftly defeated Blue. However, realizing that only two members of the team could even touch Ghost types, the hivemind collectively decided that they should beat all the trainers in the routes below. They managed to acquire the **TM for Swift** along the way, which was eventually taught to DigRat, in favor of Thunderbolt, which was deemed "the worst possible outcome". The team decided to go to Rock Tunnel and try to level up The Keeper, as he was their only hope. Eventually, the returned and visited the Name Rater's home. Their, DigRat was given a true, in-game nickname, **AAJST(???**. Many still referred to him as DigRat, although some also decided to call him **AJ**.
 
