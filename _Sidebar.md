@@ -13,6 +13,10 @@ Twitch Plays
 * [[History of Twitch Plays Pokemon]]
 * [[Pokemon List]]
 
+### Source Code
+
+* [VBA (GBA) Twitch.tv Chatbot](https://github.com/sunshinekitty5/TwitchPlaysPokemon/tree/master)
+
 ### External Links
 
 * [YouTube - Timelapse + Highlights](http://www.youtube.com/playlist?list=PL-0F87_Txx-u-mZmTTGAsDAL4rzmItdT0)
@@ -20,7 +24,3 @@ Twitch Plays
 * [Reddit - TP Pokemon Subreddit](http://www.reddit.com/r/twitchplayspokemon)
 * [TPP Google Doc Viewer](https://sites.google.com/site/twitchplayspokemonstatus/)
 * [Wikipedia - Twitch Plays Pokemon](http://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon)
-
-### Hivemind Source Code
-
-* [Source Code]() - Make your own Twitch Plays!
