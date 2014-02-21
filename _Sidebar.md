@@ -5,6 +5,7 @@
 Twitch Plays Pokemon
 ===============
 
+* [[Home]]
 * [[History of Twitch Plays Pokemon]]
 * [[Pokemon List]]
 
