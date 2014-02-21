@@ -1,6 +1,6 @@
 **Twitch Plays Pokemon** is a massively-multiplayer online co-op game, challenging a mob of anonymous internet users to collaborate, and possibly complete a game of Pokemon Red.
 
-In less than a week, the anarchic mob made unbelievable progress through the game and generated a subculture that went viral around the internet, earning the attention of the [BBC](http://www.bbc.co.uk/news/technology-26240191), [CNN](http://www.ibtimes.com/what-twitch-plays-pokemon-worldwide-pokemon-red-live-stream-attracts-thousands-players-video-1556636), and nearly every major internet community.
+In less than a week, the anarchic mob, despite the odds, made unbelievable progress through the game. The players generated a subculture that went viral around the internet, earning the attention of the [BBC](http://www.bbc.co.uk/news/technology-26240191), [CNN](http://www.ibtimes.com/what-twitch-plays-pokemon-worldwide-pokemon-red-live-stream-attracts-thousands-players-video-1556636), and nearly every major internet community. The script might even pioneer of a new form of crowdscourced co-op gaming, *Twitch Plays*.
 
 ### How it Works
 
