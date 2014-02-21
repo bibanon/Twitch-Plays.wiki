@@ -5,7 +5,7 @@
 
 ### Day 1 (2013-02-15)
 
-* [00:00:01] - Follow this format for events that have occurred. 
+* `[00:00:01]` - Follow this format for events that have occurred. 
 
 ### Day 2
 
