@@ -1,13 +1,13 @@
-**Twitch Plays Pokemon** is a social experiment, challenging a mob of anonymous internet users to collaborate, and possibly complete a game of Pokemon Red.
+**Twitch Plays Pokemon** is a massively-multiplayer online co-op game, challenging a mob of anonymous internet users to collaborate, and possibly complete a game of Pokemon Red.
 
-In less than a week, the anarchic mob made unbelievable progress through the game and generated a subculture that went viral around the internet.
+In less than a week, the anarchic mob made unbelievable progress through the game and generated a subculture that went viral around the internet, earning the attention of the 
 
 ### How it Works
 
 * A Gameboy Emulator **streams the screen** and any recent commands to Twitch.tv for players to watch. 
 * The players then **call out commands** through a chat window, causing an [script](https://github.com/sunshinekitty5/TwitchPlaysPokemon) to control the game accordingly. 
 * The players react to mishaps by countering other players, announcing a goal, or otherwise attempting to create order out of chaos.
-* Some players have weaved a narrative to explain the madness, and even a "semi-satirical" religion called "The Glory of the Helix Fossil".
+* Some players have weaved a narrative to explain the madness, a shared experience of frustrating events, and even a "semi-satirical" religion called "The Glory of the Helix Fossil".
 
 Later updates to the script introduced:
 
@@ -18,11 +18,11 @@ Progress is mindnumbingly slow, and mishaps many. But over time, the crowd manag
 
 ### Editing This Wiki
 
-We invite and encourage the community to add to (and clean up) this wiki. 
+This wiki provides a community-editable space for players to record events and folklife from the stream in real time.
 
-Editors will need:
+Jump in to add to (and clean up) this wiki. Editors will need:
 
-* [A Github Account](https://github.com/join) - After login, an edit button will appear above this wiki.
+* [A Github Account](https://github.com/join) - After login, an edit button will appear above every wikipage.
 * [Markdown Syntax](http://support.mashery.com/docs/customizing_your_portal/Markdown_Cheat_Sheet) - The same syntax famously used on [Reddit](http://www.reddit.com/wiki/commenting) and Tumblr.
 * [Imgur for Image Hosting](http://imgur.com) - Reduces the strain on the wiki.
 
