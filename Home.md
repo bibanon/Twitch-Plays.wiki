@@ -6,8 +6,8 @@ Check the sidebar for more information.
 
 ### How it Works
 
-* A Gameboy Emulator *streams the screen* and any recent commands to Twitch.tv for players to watch. 
-* The players then *call out commands* through a chat window, causing an [script](https://github.com/sunshinekitty5/TwitchPlaysPokemon) to control the game accordingly. 
+* A Gameboy Emulator **streams the screen** and any recent commands to Twitch.tv for players to watch. 
+* The players then **call out commands** through a chat window, causing an [script](https://github.com/sunshinekitty5/TwitchPlaysPokemon) to control the game accordingly. 
 
 Later updates to the script introduced:
 
