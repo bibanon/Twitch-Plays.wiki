@@ -11,14 +11,14 @@ The script used in TPP might even pioneer a new form of crowdscourced co-op gami
 * A Gameboy Emulator **streams the screen** and any recent commands to Twitch.tv for players to watch. 
 * The players then **call out commands** through a chat window, causing an [script](https://github.com/sunshinekitty5/TwitchPlaysPokemon) to control the game accordingly. 
 * The players react to mishaps by countering other players, announcing a goal, or otherwise attempting to create order out of chaos.
-* Some players have weaved a narrative to explain the madness, a shared experience of frustrating events, and even a "semi-satirical" religion called "The Glory of the Helix Fossil".
+* Some players have weaved a narrative to explain the madness, a shared experience of frustrating events, and even a religion called "The Glory of the Helix Fossil".
 
 Later updates to the script introduced:
 
 * A **Democracy** mode, requiring users to vote on the next button to press.
 * A **tug-of-war** system, allowing users to vote for the script to run a free-for-all **Anarchy** mode, or return to the organized **Democracy** mode.
 
-Progress is mindnumbingly slow, and mishaps many. But over time, the crowd manages to train their pokemon, defeat several gym leaders, and even spin a satirical narrative and mythology that explains mishaps or miracles.
+Progress is mindnumbingly slow, and mishaps many. But over time, the crowd manages to train their pokemon, defeat several gym leaders, and even spin a narrative and mythology explaining mishaps or miracles.
 
 ### Getting Started
 
