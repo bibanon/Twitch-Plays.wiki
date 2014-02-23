@@ -12,8 +12,9 @@ Twitch Plays
 
 * [[History of Twitch Plays Pokemon]]
   * [[TPP Timeline]]
-* [[The Church of the Helix Fossil]]
 * [[Factions]]
+  * [[The Church of the Helix Fossil]]
+  * [[The Church of the Dome Fossil]]
 * [[Sandbox]] - If in doubt, dump what you have here
 
 ### Source Code
