@@ -15,6 +15,7 @@ Twitch Plays
 * [[Factions]]
   * [[The Church of the Helix Fossil]]
   * [[The Church of the Dome Fossil]]
+  * [[The Church of the Old Amber]]
 * [[Sandbox]] - If in doubt, dump what you have here
 
 ### Source Code
