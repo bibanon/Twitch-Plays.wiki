@@ -8,7 +8,7 @@ Twitch Plays
 * [[Home]]
 * [Edit this Sidebar](https://github.com/bibanon/Twitch-Plays/wiki/_Sidebar/_edit)
 
-### Pokemon Red
+### TPP
 
 * [[History of Twitch Plays Pokemon]]
   * [[TPP Timeline]]
@@ -17,6 +17,9 @@ Twitch Plays
   * [[The Church of the Dome Fossil]]
   * [[The Church of the Old Amber]]
 * [[Sandbox]] - If in doubt, dump what you have here
+
+### Pokemon Red
+* [[Timeline of Events]]
 
 ### Source Code
 
